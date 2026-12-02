@@ -22,6 +22,9 @@ The same methods are available as a Julia package,
 [IChop.jl](https://github.com/yuchenxiao95/IChop.jl),
 if you would rather work in Julia directly.
 
+The package website, with an introductory article and a reference page for
+every function, is at <https://yuchenxiao95.github.io/IChop/>.
+
 ## Overview
 
 IChop addresses the computational barrier of solving
