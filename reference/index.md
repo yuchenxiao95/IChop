@@ -22,8 +22,7 @@ criteria are:
 - **BIC**: Bayesian information criterion (Schwarz, 1978)
 - **CAIC**: consistent AIC (Bozdogan, 1987)
 - **CAICF**: consistent AIC with Fisher information (Bozdogan, 1987)
-- **SIC**: square-root information criterion (Shao, 1997; Xiao and
-  Walker, 2026)
+- **SIC**: square-root information criterion (Shao, 1997)
 - **GIC2–GIC6**: generalized information criteria for high dimensions
   (Kim, Kwon and Choi, 2012)
 - **EBIC**: extended BIC (Chen and Chen, 2008)

@@ -86,8 +86,8 @@ criteria are:
 - CAICF, consistent AIC with Fisher information (Bozdogan, 1987): the
   CAIC penalty plus \\\hat\sigma^2 \log\det(X^\top X/\hat\sigma^2)/n\\.
 
-- SIC, square-root information criterion (Shao, 1997; Xiao and Walker,
-  2026): \\K\hat\sigma^2/\sqrt{n}\\.
+- SIC, square-root information criterion (Shao, 1997):
+  \\K\hat\sigma^2/\sqrt{n}\\.
 
 - GIC2–GIC6, generalized information criteria for high dimensions (Kim,
   Kwon and Choi, 2012), with penalties \\K\hat\sigma^2 p^{1/3}/n\\,
